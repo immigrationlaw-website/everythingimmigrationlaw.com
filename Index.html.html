@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Immigration Law 101: What You Need to Know</title>
+<meta name="claude:search" content="An educational one-page guide to United States immigration law for students and young adults. It explains legal statuses, ways to immigrate, citizenship, your rights, common myths, and how to avoid immigration scams. Styled like a passport with visa stamps.">
+<style>
+:root{
+  --bg:#eef0f4; --panel:#ffffff; --ink:#0e1b2e; --muted:#4f5d73; --red:#b92c28; --blue:#25488a; --line:#c9cfdb;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0b1424; --panel:#121f35; --ink:#e8ecf3; --muted:#a2afc4; --red:#ff7a72; --blue:#86abf2; --line:#26364f;}
+}
+:root[data-theme="dark"]{--bg:#0b1424; --panel:#121f35; --ink:#e8ecf3; --muted:#a2afc4; --red:#ff7a72; --blue:#86abf2; --line:#26364f;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:1.1rem;line-height:1.7}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.3rem}
+.display{font-family:Impact,Haettenschweiler,"Arial Narrow Bold","Arial Black",sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase}
+header{padding:3.5rem 0 2.5rem;border-bottom:3px double var(--line);position:relative}
+h1{font-size:clamp(3rem,13vw,6.5rem);line-height:.92;margin:0 0 1.2rem;max-width:11ch}
+.sub{font-size:1.25rem;color:var(--muted);max-width:34rem;margin:0 0 1.6rem}
+.stamp{position:absolute;right:.6rem;top:1.6rem;width:7.6rem;height:7.6rem;border:4px solid var(--red);border-radius:50%;color:var(--red);display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.05rem;line-height:1.1;transform:rotate(-14deg);opacity:.9;animation:slam .5s cubic-bezier(.2,1.4,.4,1) .2s both}
+.stamp::after{content:"";position:absolute;inset:6px;border:1.5px solid var(--red);border-radius:50%}
+@keyframes slam{from{transform:rotate(-14deg) scale(1.9);opacity:0}to{transform:rotate(-14deg) scale(1);opacity:.9}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}html{scroll-behavior:auto}}
+nav{display:flex;flex-wrap:wrap;gap:.5rem}
+nav a{font-family:system-ui,sans-serif;font-size:.9rem;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);padding:.3rem .75rem;border-radius:3px}
+nav a:hover{background:var(--ink);color:var(--bg)}
+section{padding:2.8rem 0 .5rem}
+h2{font-size:clamp(1.9rem,6vw,2.7rem);line-height:1;margin:0 0 1rem;color:var(--blue)}
+h3{font-family:system-ui,sans-serif;font-size:1.05rem;margin:0 0 .3rem}
+p{margin:0 0 1rem;max-width:42rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin:1.2rem 0}
+.card{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--blue);padding:1rem 1.1rem;border-radius:4px}
+.card.red{border-left-color:var(--red)}
+.card p{margin:0;font-size:1rem;line-height:1.55}
+.card h3{font-size:1.05rem}
+dl{margin:1rem 0}
+dt{font-family:system-ui,sans-serif;font-weight:700;margin-top:1rem}
+dd{margin:.15rem 0 0;max-width:42rem}
+ul.plain{padding-left:1.2rem;max-width:42rem}
+ul.plain li{margin-bottom:.6rem}
+.callout{background:var(--panel);border:2px solid var(--red);padding:1rem 1.2rem;border-radius:4px;margin:1.4rem 0;max-width:42rem}
+.callout p{margin:0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:4px;margin:.6rem 0;max-width:42rem}
+summary{cursor:pointer;padding:.8rem 1rem;font-family:system-ui,sans-serif;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"MYTH ";color:var(--red);font-family:Impact,"Arial Narrow Bold",sans-serif;font-weight:400;letter-spacing:.04em;margin-right:.3rem}
+details[open] summary{border-bottom:1px solid var(--line)}
+details p{padding:.8rem 1rem 0;margin:0 0 .9rem}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+footer{margin-top:3.5rem;padding:1.6rem 0 3rem;border-top:3px double var(--line);color:var(--muted);font-size:.95rem}
+footer p{max-width:42rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="stamp display" aria-hidden="true">Know<br>your<br>rights</div>
+    <h1 class="display">Immigration Law 101</h1>
+    <p class="sub">A plain-language guide to how U.S. immigration law works, who it affects, and what everyone should know before they need it.</p>
+    <nav aria-label="Sections">
+      <a href="#status">Legal statuses</a>
+      <a href="#paths">Ways to immigrate</a>
+      <a href="#citizenship">Citizenship</a>
+      <a href="#rights">Your rights</a>
+      <a href="#myths">Myths</a>
+      <a href="#help">Getting real help</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="status">
+  <h2 class="display">The four basic statuses</h2>
+  <p>Immigration law is mostly about one question: what is a person legally allowed to do in the United States? Almost everyone fits into one of these groups.</p>
+  <div class="grid">
+    <div class="card"><h3>U.S. citizen</h3><p>Born in the U.S. or naturalized. Can vote, hold a U.S. passport, and cannot be deported.</p></div>
+    <div class="card"><h3>Lawful permanent resident</h3><p>A “green card” holder. Can live and work here permanently, but is not a citizen and can lose status for serious crimes or other violations.</p></div>
+    <div class="card"><h3>Temporary status</h3><p>Visitors, students, temporary workers, and others allowed to stay for a set purpose and time. Breaking the terms can end the status.</p></div>
+    <div class="card red"><h3>No lawful status</h3><p>People who entered without permission or stayed past their authorized time. They can face removal (deportation), but they still have legal rights.</p></div>
+  </div>
+  <dl>
+    <dt>Visa vs. status</dt>
+    <dd>A visa is a document that lets you ask to enter the country. Status is what you are allowed to do once you’re inside. People mix these up all the time, and the difference matters.</dd>
+  </dl>
+</section>
+
+<section id="paths">
+  <h2 class="display">Ways people come and stay legally</h2>
+  <dl>
+    <dt>Family</dt>
+    <dd>Citizens and green card holders can sponsor certain relatives. Spouses, parents, and minor children of citizens get the highest priority. Other categories can wait many years because of annual limits.</dd>
+    <dt>Work</dt>
+    <dd>Employers can sponsor workers with needed skills. Temporary work visas, like the H-1B, are limited in number and usually tied to one employer.</dd>
+    <dt>Study</dt>
+    <dd>International students usually hold F-1 status. It allows school, but work is tightly limited, and it requires staying enrolled and following program rules.</dd>
+    <dt>Humanitarian protection</dt>
+    <dd>Refugees apply from outside the U.S. Asylum seekers apply from inside the U.S. or at the border and must show a well-founded fear of persecution based on race, religion, nationality, political opinion, or membership in a particular social group. There is generally a one-year filing deadline for asylum.</dd>
+    <dt>Diversity visa lottery</dt>
+    <dd>A yearly random drawing gives a limited number of green cards to people from countries with low levels of immigration to the U.S.</dd>
+    <dt>DACA</dt>
+    <dd>Deferred Action for Childhood Arrivals protects some people brought here as children from deportation and gives them work permits. It does not lead to citizenship, and its legal status has been tied up in court for years.</dd>
+  </dl>
+</section>
+
+<section id="citizenship">
+  <h2 class="display">How people become citizens</h2>
+  <dl>
+    <dt>By birth</dt>
+    <dd>The 14th Amendment says people born in the U.S. and subject to its jurisdiction are citizens. On June 30, 2026, the Supreme Court ruled 6–3 against a Trump executive order that tried to restrict this, reaffirming that virtually everyone born on U.S. soil is a citizen. Some political leaders have said they want Congress to take up the issue, so it may stay in the news.</dd>
+    <dt>Through parents</dt>
+    <dd>Children born abroad to U.S. citizen parents can be citizens too, depending on the parents’ history and the child’s situation.</dd>
+    <dt>Naturalization</dt>
+    <dd>Green card holders can apply to become citizens, generally after five years (three if married to and living with a citizen). Applicants must be 18 or older, show good moral character, and pass an English test and a civics test.</dd>
+  </dl>
+</section>
+
+<section id="rights">
+  <h2 class="display">Your rights</h2>
+  <p>The Constitution protects “persons,” not just citizens. These basics apply to everyone in the U.S., no matter their status.</p>
+  <ul class="plain">
+    <li><strong>You can stay silent.</strong> You don’t have to answer questions about where you were born or how you entered the country.</li>
+    <li><strong>Your home is protected.</strong> Officers generally need a warrant signed by a judge to enter. An administrative form from an immigration agency is not the same thing.</li>
+    <li><strong>You can talk to a lawyer.</strong> In immigration court, you can have an attorney, but the government does not provide one for free.</li>
+    <li><strong>Don’t sign what you don’t understand.</strong> Documents handed to you can waive important rights. Ask to read them and to speak with a lawyer first.</li>
+    <li><strong>You can’t be treated unfairly because of race or national origin.</strong> Equal protection and due process apply to everyone.</li>
+    <li><strong>Kids can go to school.</strong> Under <em>Plyler v. Doe</em> (1982), public schools can’t deny K–12 education because of a child’s immigration status.</li>
+    <li><strong>Keep your papers.</strong> Lawful noncitizens age 18 and older are generally required to carry proof of their status. Keep copies of important documents in a safe place.</li>
+  </ul>
+  <div class="callout"><p><strong>Know the deadlines.</strong> Missing a court date, a renewal date, or a response deadline can cause serious problems. Write dates down and check mail regularly.</p></div>
+</section>
+
+<section id="myths">
+  <h2 class="display">Myths and facts</h2>
+  <p>Tap each one to see what’s actually true.</p>
+  <details><summary>Marrying a citizen gives you a green card right away.</summary><p>No. It starts a long process with interviews and proof that the marriage is real. Marriage fraud is a serious crime.</p></details>
+  <details><summary>Having a U.S.-born child makes the parents legal.</summary><p>No. A citizen child can’t sponsor a parent until the child turns 21, and a parent’s past unlawful entry or stay can complicate things even then.</p></details>
+  <details><summary>Being undocumented means you have no rights.</summary><p>No. Constitutional protections like due process apply to every person in the U.S. People without status can still go to court, call the police, and speak to a lawyer.</p></details>
+  <details><summary>Overstaying a visa is a crime.</summary><p>Mostly no. Overstaying is generally a civil violation that can lead to removal and future bars on returning. Entering without inspection is a federal misdemeanor. Both can have serious consequences.</p></details>
+  <details><summary>Noncitizens can vote in U.S. elections.</summary><p>No. Voting in federal elections as a noncitizen is illegal and can lead to deportation and criminal charges.</p></details>
+  <details><summary>Undocumented immigrants don’t pay taxes.</summary><p>Many do. They pay sales and property taxes, and many file income taxes using an ITIN (Individual Taxpayer Identification Number).</p></details>
+</section>
+
+<section id="help">
+  <h2 class="display">Getting real help</h2>
+  <p>Immigration cases are complicated, and mistakes can be hard to undo. Fake “immigration consultants” take advantage of people every day.</p>
+  <ul class="plain">
+    <li>Only a licensed attorney or a representative accredited by the Department of Justice can give legal advice on immigration.</li>
+    <li>A <em>notario</em> in the U.S. is not a lawyer. Be careful of anyone who guarantees results or asks for cash only.</li>
+    <li>Government forms and instructions are free at <a href="https://www.uscis.gov" rel="noopener">uscis.gov</a>. Never pay a company for blank forms.</li>
+    <li>Free or low-cost help is available through nonprofits. <a href="https://www.immigrationlawhelp.org" rel="noopener">ImmigrationLawHelp.org</a> lets you search by location.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>This page is for education only and is not legal advice. Immigration rules and court rulings change quickly, so check <a href="https://www.uscis.gov" rel="noopener">uscis.gov</a> or talk to a licensed immigration attorney for your situation. Information current as of December 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
